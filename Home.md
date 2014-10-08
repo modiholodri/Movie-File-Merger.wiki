@@ -1,2 +1,5 @@
 Welcome to the Movie-File-Merger wiki!
-https://github.com/Modi777/Movie-File-Merger.wiki.git
+
+Have a look at the Movie File Merger website...
+
+http://modi777.github.io/Movie-File-Merger/
