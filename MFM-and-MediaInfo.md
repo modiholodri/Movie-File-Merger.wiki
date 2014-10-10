@@ -1,5 +1,3 @@
-# MFM and MediaInfo
-
 You can find more information about MediaInfo on http://mediainfo.sourceforge.net.  MediaInfo is a convenient unified display of the most relevant technical and tag data for video and audio files.
 
 Use MediaInfo to get detailed information about the video files.
