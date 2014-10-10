@@ -1,4 +1,3 @@
-# Select the Collection Type
 A collection is the sum of items, which match certain criteria, like Movies, Documentaries or Series.  Try to keep the collections in separate top level folders on your hard disks, to make your life easier when processing your collections.
 
 ![Collection Type](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/CollectionType.jpg) 
