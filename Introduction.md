@@ -1,4 +1,3 @@
-# Introduction
 The purpose of Movie File Merger (MFM) is to support the combination video collections, like movies, series, or documentaries.  
 MFM makes it easier for you to select which items are copied or moved and which items are not touched.  It only considers relevant files and ignores the rest.
 MFM helps you to select the items to copy before hand, and hence reduces the hassle of selecting the items when they actually should be copied or moved.
