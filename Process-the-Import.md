@@ -1,5 +1,3 @@
-## Process the Import
-
 The process Import section allows you to copy or move the actual video and subtitle files.  You have to install TeraCopy to do the actual processing.  See the Installation section how to setup TeraCopy so that it does not replace the default Windows copy or move.
  
 ![Process Import](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/ProcessImport.jpg)
