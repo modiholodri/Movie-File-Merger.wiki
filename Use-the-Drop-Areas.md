@@ -1,4 +1,3 @@
-# Use the Drop Areas
 Drop items from the lists on the drop areas to perform actions on them, like save a list, search the internet, erase items for a list, play the video, or get detailed video format information.
 
 ![Drop Areas](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/DropAreas.jpg) 
