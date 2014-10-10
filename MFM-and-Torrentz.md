@@ -1,5 +1,3 @@
-# MFM and Torrentz
-
 You can find more information about Torrentz on http://torrentz.eu/
 
 1. Torrentz is a meta-search engine (aggregator) and a Multisearch. This means we just search other search engines.
