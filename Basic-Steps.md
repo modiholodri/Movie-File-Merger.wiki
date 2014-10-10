@@ -1,4 +1,3 @@
-# Basic Steps
 Create a list of your existing items, by adding all top level folders of one collection type on all your hard disks to the Existing list.  Save the Existing list, by switching to another collection type.  Use Save List As... to export the list for later processing or as a backup.
 
 Get an Import folder or a list from Dropbox, so that you can see which items you have and which garbage are.  Erase the existing and garbage items from the Import list, so that only new items and wish items are left in the Import list.
