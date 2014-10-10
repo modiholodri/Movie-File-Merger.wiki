@@ -20,7 +20,7 @@ When the name of a movie is processed, it is reduced according to certain criter
 The recommended naming format for movies is…
 <Movie Title> (<year>)
 
-![Movies Format](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/MoviesFormat.jpg)
+![Movies Format](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/MovieFormat.jpg)
 
 The important thing is that the year is immediately after the name.  If round brackets are used or not is not that important and the main reason is readability.	 
 
