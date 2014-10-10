@@ -1,5 +1,3 @@
-# MFM and Dropbox
-
 Some information from https://www.dropbox.com is shown here.  "One place for all your stuff, wherever you are."  Dropbox is a home for all your photos, docs, videos, and files.  Anything you add to Dropbox will automatically show up on all your computers, phones and even the Dropbox website — so you can access your stuff from anywhere.  Dropbox also makes it super easy to share with others, whether you're a student or professional, parent or grandparent.  Even if you accidentally spill a latte on your laptop, have no fear!  Relax knowing that your stuff is safe in Dropbox and will never be lost.
 
 MFM is designed to be executed as a whole in Dropbox.  Use Dropbox to share your lists with your friends.  Dropbox is best used to the right side of MFM in the Windows Explorer.  Basically there are three folders in Dropbox, which are relevant for MFM...
