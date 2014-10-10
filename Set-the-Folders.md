@@ -1,5 +1,3 @@
-# Set the Folders
-
 There are two folders, which are relevant for the processing of files, the Target and the Import folder.  When you click the progress bar the files which match the Wish items in the Import list are copied or moved from the Import folder to the Target folder.
  
 ![Folders](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/Folders.jpg)
