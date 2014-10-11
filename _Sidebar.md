@@ -1,8 +1,10 @@
-##### [MFM Home](Home)
+##### [MFM Wiki Home](Home)
 
-[Introduction](Introduction)
+##### [Introduction](Introduction)
+- [MFM Settings](MFM Settings)
+- [Installation](Installation)
 
-##### [MFM Usage](MFM Usage)
+##### [Usage](MFM Usage)
 - [Basic Steps](Basic Steps)
 - [Select the Collection Type](Select the Collection Type)
 - [Use the Drop Areas](Use the Drop Areas)
@@ -21,6 +23,4 @@
 - [General Organization](General Organization)
 - [Clean Up Programs](Clean Up Programs)
 
-[MFM Settings](MFM Settings)
-
-[Installation](Installation)
+##### [About](About)
