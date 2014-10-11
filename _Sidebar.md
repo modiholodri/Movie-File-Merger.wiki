@@ -1,6 +1,5 @@
 ##### [MFM Wiki Home](Home)
-
-##### [Introduction](Introduction)
+- [Introduction](Introduction)
 - [MFM Settings](MFM Settings)
 - [Installation](Installation)
 
