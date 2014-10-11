@@ -1,0 +1,3 @@
+##### Movie File Merger
+
+I started working on Movie File Merger some years ago to avoid copying the same stuff again and again.  Slowly MFM grew until it reached the point where it was more or less ready to share with others...
