@@ -3,7 +3,7 @@
 - [MFM Settings](MFM Settings)
 - [Installation](Installation)
 
-##### [Usage](MFM Usage)
+##### [MFM Usage](MFM Usage)
 - [Basic Steps](Basic Steps)
 - [Select the Collection Type](Select the Collection Type)
 - [Use the Drop Areas](Use the Drop Areas)
@@ -22,4 +22,7 @@
 - [General Organization](General Organization)
 - [Clean Up Programs](Clean Up Programs)
 
-##### [About](About)
+##### [About MFM](About)
+- [Regular Expressions](Brief Regular Expressions Explanation)
+- [Log, About, Instructions](The Log, About, and Instructions)
+- [Warranty](Warranty)
