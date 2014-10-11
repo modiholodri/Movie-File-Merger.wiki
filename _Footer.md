@@ -3,5 +3,6 @@
 [Settings](https://github.com/Modi777/Movie-File-Merger/wiki/MFM Settings) | 
 [Collection Organization](https://github.com/Modi777/Movie-File-Merger/wiki/Collection Organization) | 
 [Installation](https://github.com/Modi777/Movie-File-Merger/wiki/Installation) | 
-[About](https://github.com/Modi777/Movie-File-Merger/wiki/About) | 
-Movie File Merger (c) 2014 Reinhold Lauer
+[About](https://github.com/Modi777/Movie-File-Merger/wiki/About)
+
+<div align="center"> Movie File Merger (c) 2014 Reinhold Lauer </div>
