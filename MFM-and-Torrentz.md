@@ -1,6 +1,6 @@
 You can find more information about Torrentz on http://torrentz.eu/
 
-1. Torrentz is a meta-search engine (aggregator) and a Multisearch. This means we just search other search engines.
+> 1. Torrentz is a meta-search engine (aggregator) and a Multisearch. This means we just search other search engines.
 1. Torrentz is a very powerful internet location search tool.
 1. Torrentz is neither a torrent cache, torrent tracker nor a torrent directory.
 1. Torrentz does not host or "make available" any files or torrents in any way, shape or form.
