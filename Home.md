@@ -20,4 +20,5 @@ There are multiple manuals, which are more or less interconnected, involved in t
 
 ### :arrow_double_down: The Download & Website...
 Have a look at the [Movie File Merger Website][], where you can download the project as ZIP or TAR, or the installation folder for the latest release.  Basically, you just have to put the installation folder somewhere, see [MFM Installation][] for details.
+[MFM Installation]: https://github.com/Modi777/Movie-File-Merger/wiki/installation/
 [Movie File Merger Website]: http://modi777.github.io/Movie-File-Merger/
