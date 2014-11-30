@@ -18,13 +18,14 @@ A movie is a video telling a fictive story by the use of actors or a story or ev
 When the name of a movie is processed, it is reduced according to certain criteria to ease the matching of the movies.  MFM tries to cleanup Movie names, by cutting them of before the year, in the files name.  If no year is found it is tried to clean up the name according to some other criteria.  However, the better the naming of the files is that better MFM works.
 
 The recommended naming format for movies is…
-<Movie Title> (<year>)
+
+        <Movie Title> (<year>)
 
 ![Movies Format](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/MovieFormat.jpg)
 
 The important thing is that the year is immediately after the name.  If round brackets are used or not is not that important and the main reason is readability.	 
 
-I would recommend having no subfolders for each movie.  If you want to can separate your movies somehow according to genres, but the challenge with this implementation is that all movies are of more than one genre, like action comedy or a romance drama.  To get a good overview of all the stuff you have you can use a database program like the Personal Video Database.  PVD can download information from the IMDb.  With PVD you can mark you movies as seen and filter or sort them according to many criteria.
+I would recommend having no sub-folders for each movie.  If you want to can separate your movies somehow according to genres, but the challenge with this implementation is that all movies are of more than one genre, like action comedy or a romance drama.  To get a good overview of all the stuff you have you can use a database program like the Personal Video Database.  PVD can download information from the IMDb.  With PVD you can mark you movies as seen and filter or sort them according to many criteria.
 
 ## Documentaries
 A documentary is video that is telling a more real story by the use of presenters or a movie or a television program that provides a factual record or report.  Documentaries are treated like movies concerning the item names.  Some sample Documentaries are...
@@ -42,11 +43,16 @@ Series are a video collection telling a fictive story in multiple parts or episo
 
 The Series collection is treated, different from the Movies collection.  Items in the Garbage or Wish list are even reduced further, to the Series title.  The Existing and Import lists contain also the episode identifier.  The episode title is removed after the episode identifier, to enable better matching of the episodes.
 
-The recommended naming formats for episodes are…
-<Series Name> S<Season Number>E<Episode Number> <Episode Title>
-<Series Name> <Season Number>x<Episode Number> <Episode Title>
-<Series Name> season <Season Number> episode <Episode Number> <Episode Title>	 
-The series should be in a folder for the each series and sub-folders for each season.  
+The recommended naming format for episodes is…
+
+        <Series Name> S<Season Number>E<Episode Number> <Episode Title>
+
+Other options are...
+
+        <Series Name> <Season Number>x<Episode Number> <Episode Title>
+        <Series Name> season <Season Number> episode <Episode Number> <Episode Title>	 
+
+All episodes should be in a folder for each series.  
 
 ![Series Format](https://raw.githubusercontent.com/Modi777/Movie-File-Merger/master/Manuals/SeriesFormat.jpg)
 
