@@ -1,6 +1,6 @@
 ##### :house: [MFM Wiki Home](Home)
 - :eyes: [Build Instructions](Build Instructions)
-- :eyes: [C# Style Guidelines](C# Style Guidelines)
+- :eyes: [C# Style Guidelines](C#-Style-Guidelines)
 - :eyes: [Distribution Instructions](Distribution Instructions)
 
 ##### :books: [MFM User Manual](http://movie-file-merger.org/usermanual.html)
