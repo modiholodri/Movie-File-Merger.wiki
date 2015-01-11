@@ -3,7 +3,7 @@
 - :eyes: [C# Style Guidelines](C# Style Guidelines)
 - :eyes: [Distribution Instructions](Distribution Instructions)
 
-##### :books: [MFM User Manual](http://modi777.gitbooks.io/movie-file-merger-user-manual/)
+##### :books: [MFM User Manual](http://movie-file-merger.org/usermanual.html)
 - :book: [Introduction](Introduction)
 - :book: [MFM Settings](MFM Settings)
 - :book: [Installation](Installation)
@@ -25,7 +25,7 @@
 - :book: [MFM & Torrentz](MFM and Torrentz)
 - :book: [Share Rings](Share Rings)
 
-##### :books: [Collection Organization](http://modi777.gitbooks.io/how-to-oraganize-videos-on-your-hard-disks/)
+##### :books: [Collection Organization](http://movie-file-merger.org/organizevideos.html)
 - :book: [Introduction](Collection Organization)
 - :book: [General Organization](General Organization)
 - :book: [Clean Up Programs](Clean Up Programs)
