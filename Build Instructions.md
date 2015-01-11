@@ -28,9 +28,3 @@ Do following to make a MFM release...
 - Test that MFM Setup can be installed and that all the data are Ok.
 
 Note: MFM will also create a MFM Private Folder at the same level as the Debug or Release folders, so don't run MFM in the Installation Folder.
-
-### GitHub Release... ###
-
-- Update the change log.
-- Attach the MFM Setup to the release.
-- Finalize the release.
