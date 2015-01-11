@@ -21,12 +21,6 @@ Do following to make a MFM release...
 - Update the year in the About tab.
 - Run MFM and close SharpDevelop.
 
-##### Update Stuff... #####
-
-- Update the MFM User Manual.
-- Push the new version of the MFM User Manual.
-- Update the MFM Wiki.
-
 ##### Build the Installer... #####
 
 - Copy the Movie File Merger.exe from the Release folder in the Installation Folder/MFM Program folder.
@@ -40,5 +34,3 @@ Note: MFM will also create a MFM Private Folder at the same level as the Debug o
 - Update the change log.
 - Attach the MFM Setup to the release.
 - Finalize the release.
-
-- Download the MFM Setup from NoNags.
