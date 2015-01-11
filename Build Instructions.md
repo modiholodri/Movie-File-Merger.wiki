@@ -1,5 +1,3 @@
-## :eyes: Build Instructions :eyes:
-
 ### Simple Build ###
 
 Do following to compile MFM for the first time and set up the basic environment...
