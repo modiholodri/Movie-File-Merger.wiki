@@ -1,7 +1,14 @@
 ##### :house: [MFM Wiki Home](Home)
+- :eyes: [Build Instructions](Build Instructions)
+- :eyes: [C# Style Guidelines](C# Style Guidelines)
+- :eyes: [Distribution Instructions](Distribution Instructions)
+
+##### :books: [MFM User Manual](http://modi777.gitbooks.io/movie-file-merger-user-manual/)
 - :book: [Introduction](Introduction)
 - :book: [MFM Settings](MFM Settings)
 - :book: [Installation](Installation)
+- :book: [Regular Expressions](Brief Regular Expressions Explanation)
+- :book: [Log, About, Instructions](The Log, About, and Instructions)
 
 ##### :book: [MFM Usage](MFM Usage)
 - :book: [Basic Steps](Basic Steps)
@@ -18,11 +25,10 @@
 - :book: [MFM & Torrentz](MFM and Torrentz)
 - :book: [Share Rings](Share Rings)
 
-##### :book: [Collection Organization](Collection Organization)
+##### :books: [Collection Organization](http://modi777.gitbooks.io/how-to-oraganize-videos-on-your-hard-disks/)
+- :book: [Introduction](Collection Organization)
 - :book: [General Organization](General Organization)
 - :book: [Clean Up Programs](Clean Up Programs)
 
 ##### :information_source: [About MFM](About)
-- :book: [Regular Expressions](Brief Regular Expressions Explanation)
-- :book: [Log, About, Instructions](The Log, About, and Instructions)
 - :warning: [Warranty](Warranty)
