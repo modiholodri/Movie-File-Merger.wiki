@@ -28,5 +28,6 @@ Do following to make a MFM release...
 - Update the year in Inno Setup
 - Generate the MFM Setup.exe with Inno Setup.
 - Test that MFM Setup can be installed and that all the data are Ok.
+- Commit all changes
 
 Note: MFM will also create a MFM Private Folder at the same level as the Debug or Release folders, so don't run MFM in the Installation Folder.
