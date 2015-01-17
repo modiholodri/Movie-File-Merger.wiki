@@ -24,6 +24,8 @@ Do following to make a MFM release...
 ##### Build the Installer... #####
 
 - Copy the Movie File Merger.exe from the Release folder in the Installation Folder/MFM Program folder.
+- Update the version in Inno Setup
+- Update the year in Inno Setup
 - Generate the MFM Setup.exe with Inno Setup.
 - Test that MFM Setup can be installed and that all the data are Ok.
 
