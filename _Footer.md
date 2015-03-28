@@ -1,1 +1,1 @@
-<div align="center"> :deciduous_tree: Movie File Merger :copyright: 2014 Reinhold Lauer :deciduous_tree: </div>
+<div align="center"> :deciduous_tree: Movie File Merger :copyright: 2015 Reinhold Lauer :deciduous_tree: </div>
