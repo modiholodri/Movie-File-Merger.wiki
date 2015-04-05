@@ -17,7 +17,7 @@ Do following to make a MFM release...
 
 - Open the Movie File Merger solution with SharpDevelop.
 - Change the build configuration to Release.
-- Update the version in the About tab.
+- Update the version in AssemblyInfo.cs.
 - Update the year in the About tab.
 - Run MFM and close SharpDevelop.
 
@@ -27,7 +27,7 @@ Do following to make a MFM release...
 - Update the short instructions
 - Update the version in Inno Setup
 - Update the year in Inno Setup
-- Generate the MFM Setup.exe with Inno Setup.
+- Generate the MFMSetup.exe with Inno Setup.
 - Test that MFM Setup can be installed and that all the data are Ok.
 - Commit all changes
 
