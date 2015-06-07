@@ -18,7 +18,6 @@ Do following to make a MFM release...
 - Open the Movie File Merger solution with SharpDevelop.
 - Change the build configuration to Release.
 - Update the version in AssemblyInfo.cs.
-- Update the year in the About tab.
 - Run MFM and close SharpDevelop.
 
 ##### Build the Installer... #####
