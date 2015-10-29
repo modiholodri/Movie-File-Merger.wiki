@@ -1,4 +1,4 @@
-These style guidelines are more or a copy the C♯ Coding Style Guide Version 0.3 by Mike Krüger, mike@icsharpcode.net.  These style guidelines be simplified and adapted more over time to match the need for MFM.
+These style guidelines are more or less a copy the C♯ Coding Style Guide Version 0.3 by Mike Krüger, mike@icsharpcode.net.  These style guidelines will be simplified and adapted more over time to match the need for MFM.
 
 Basically, the code should be easy to read.  Variable names should point out the type of the variable and be descriptive, but not too long.  Function names should be kept short and not too many empty lines should be inserted.
 
