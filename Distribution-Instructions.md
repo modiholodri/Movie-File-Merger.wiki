@@ -11,7 +11,6 @@
 - Update Movie_File_Merger_pad.xml
 
 - Update http://www.movie-file-merger.org/images/MFM.gif
-http://movie-file-merger.org/Movie_File_Merger_pad.xml
 
 ### Distribution Checking... ###
 - Download the PDF MFM User Manual from GitBooks.
