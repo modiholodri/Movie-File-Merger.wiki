@@ -2,7 +2,7 @@
 
 Do following to compile MFM for the first time and set up the basic environment...
 
-- Open the Movie File Merger solution from SharpDevelop.
+- Open the Movie File Merger solution.
 - Change the build configuration to Debug.
 - Run MFM and close it.
 - Copy the files from Installation Folder\MFM Program in the Debug or Release folder.
@@ -13,17 +13,14 @@ Do following to compile MFM for the first time and set up the basic environment.
 
 Do following to make a MFM release...
 
-##### In SharpDevelop... #####
-
-- Open the Movie File Merger solution with SharpDevelop.
+- Open the Movie File Merger solution.
 - Change the build configuration to Release.
 - Update the version in AssemblyInfo.cs.
-- Run MFM and close SharpDevelop.
+- Run MFM and close the development environment.
 
 ##### Build the Installer... #####
 
 - Copy the Movie File Merger.exe from the Release folder in the Installation Folder/MFM Program folder.
-- Update the short instructions
 - Update the version in Inno Setup
 - Update the year in Inno Setup
 - Generate the MFMSetup.exe with Inno Setup.
